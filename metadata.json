@@ -1,0 +1,6 @@
+{
+  "name": "Sochix AI",
+  "description": "An intelligent Android AI companion named Sochix AI powered by Firebase AI Logic without requiring any API key.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
